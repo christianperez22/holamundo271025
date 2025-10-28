@@ -1,0 +1,7 @@
+C:\holamundo\holamundo\bin\Debug\holamundo.exe.config
+C:\holamundo\holamundo\bin\Debug\holamundo.exe
+C:\holamundo\holamundo\bin\Debug\holamundo.pdb
+C:\holamundo\holamundo\obj\Debug\holamundo.csproj.AssemblyReference.cache
+C:\holamundo\holamundo\obj\Debug\holamundo.csproj.CoreCompileInputs.cache
+C:\holamundo\holamundo\obj\Debug\holamundo.exe
+C:\holamundo\holamundo\obj\Debug\holamundo.pdb
