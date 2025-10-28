@@ -8,7 +8,7 @@ namespace HelloWorldCS
         {
             Console.WriteLine("¡Hola, mundo!");
 
-            console.writeline("mi nombre completo es:");
+            console.writeline("mi nombre completo es:" + apellido);
         }
     }
 }
